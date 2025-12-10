@@ -1,0 +1,35 @@
+h1 {
+    color: blueviolet;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+#italic {
+    font-style: italic;
+}
+
+body {
+    background-image: url("feuilles.png");
+    background-repeat: repeat;
+}
+
+p {
+    color: white;
+}
+
+h2 {
+    color: white;
+    font-size: 30px;
+}
+
+.pingouin {
+    text-align: center;
+    position: absolute;
+    padding-left: 40%;
+
+}
+
+.pingouin1 img {
+    max-width: 200px;
+    height: auto;
+}
